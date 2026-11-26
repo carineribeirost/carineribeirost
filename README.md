@@ -28,6 +28,8 @@ My name is Carine Ribeiro dos Santos and I'm a PhD Candidate in Chemistry, worki
 ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 ---
 
@@ -51,6 +53,12 @@ My name is Carine Ribeiro dos Santos and I'm a PhD Candidate in Chemistry, worki
 ![RAPIDS](https://img.shields.io/badge/RAPIDS-%2376B900.svg?style=for-the-badge&logo=nvidia&logoColor=white)
 ![RDKit](https://img.shields.io/badge/RDKit-%230073AA.svg?style=for-the-badge&logoColor=white)
 ![Pymatgen](https://img.shields.io/badge/Pymatgen-%23E94E32.svg?style=for-the-badge&logoColor=white)
+
+---
+
+#### Molecular Simulation
+![GROMACS](https://img.shields.io/badge/GROMACS-%23003D7C.svg?style=for-the-badge&logoColor=white)
+![LAMMPS](https://img.shields.io/badge/LAMMPS-%232a78d6.svg?style=for-the-badge&logoColor=white)
 ![ASE](https://img.shields.io/badge/ASE-%232B6CB0.svg?style=for-the-badge&logoColor=white)
 
 ---
