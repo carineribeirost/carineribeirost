@@ -5,7 +5,7 @@
 
 ## Hi there 👋
 
-My name is Carine Ribeiro dos Santos and I'm a PhD Candidate in Chemistry, working at the intersection of AI, cheminformatics, and computational drug discovery, spanning from predictive and generative models to molecular simulations and structure-based validation. I share what I learn along the way, feel free to explore and ask questions, I'd love to help!
+My name is Carine Ribeiro dos Santos and I hold a PhD in Chemistry, working at the intersection of AI, cheminformatics, and computational drug discovery, spanning from predictive and generative models to molecular simulations and structure-based validation. I share what I learn along the way, feel free to explore and ask questions, I'd love to help!
 
 
 ---
@@ -65,9 +65,9 @@ My name is Carine Ribeiro dos Santos and I'm a PhD Candidate in Chemistry, worki
 
 ### 📕 Latest Published Articles
 
-[Machine Learning and Molecular Modeling for Drug Repurposing Targeting Potential PI3Kα Inhibitors in Post-CoViD-19 Pulmonary Fibrosis](https://pubs.acs.org/doi/full/10.1021/acsomega.5c08980) — ACS Omega, 2025
+[Machine Learning and Molecular Modeling for Drug Repurposing Targeting Potential PI3Kα Inhibitors in Post-CoViD-19 Pulmonary Fibrosis](https://pubs.acs.org/doi/full/10.1021/acsomega.5c08980) — ACS Omega, 2026
 
-[Combining Machine-Learning and Classical Potentials for Grand Canonical Monte Carlo Simulation of Chemisorption](https://pubs.acs.org/doi/10.1021/acs.jpcc.5c05656) — J. Phys. Chem. C, 2025
+[Combining Machine-Learning and Classical Potentials for Grand Canonical Monte Carlo Simulation of Chemisorption](https://pubs.acs.org/doi/10.1021/acs.jpcc.5c05656) — J. Phys. Chem. C, 2026
 
 [Heterogeneous Multitask Learning Across the Chemical Space](https://research.ibm.com/publications/heterogeneous-multitask-learning-across-the-chemical-space) — ACS Spring, 2025
 
